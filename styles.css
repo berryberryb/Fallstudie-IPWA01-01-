@@ -1,0 +1,83 @@
+/* Kolory dopasowane do logo: delikatny róż + czerwony akcent */
+:root {
+  --brand-red: #b5333a;
+  --brand-red-light: #f9ecec;
+}
+
+/* Logo w headerze */
+.logo-img {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+}
+
+/* Tekst obok logo (opcjonalnie, bo logo już zawiera napis) */
+.brand-title {
+  font-weight: 600;
+  color: var(--brand-red);
+}
+
+.brand-subtitle {
+  font-size: 0.8rem;
+  color: #999;
+}
+
+/* Hero */
+.hero-section {
+  background-color: var(--brand-red-light);
+}
+
+.hero-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.hero-logo {
+  width: 120px;
+  height: 120px;
+  border-radius: 24px;
+}
+
+/* Przyciski w kolorze marki */
+.btn-primary {
+  background-color: var(--brand-red);
+  border-color: var(--brand-red);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #92262c;
+  border-color: #92262c;
+}
+
+/* Box z adresem */
+.info-box {
+  background-color: var(--brand-red-light);
+  border-radius: 16px;
+}
+
+/* Formularz */
+.pickup-fields {
+  display: none; /* domyślnie schowane, bo zaznaczona Übergabe an der Geschäftsstelle */
+}
+
+.confirmation-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Helper do ukrywania */
+.d-none {
+  display: none !important;
+}
+
+/* Trochę ładniejsza typografia ogólnie */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+h1, h2, h3, h4, h5 {
+  color: #333;
+}
