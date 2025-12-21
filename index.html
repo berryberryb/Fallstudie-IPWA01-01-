@@ -1,273 +1,360 @@
 <!DOCTYPE html>
 <html lang="de" dir="ltr">
-<head>
-  <meta charset="UTF-8">
-  <title>Kleiderspenden München – Registrierung</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Umweltfreundliche Kleiderspenden München – Registrierung</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <!-- CSS framework - Bootstrap -->
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-  >
+    <!-- CSS framework Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
 
-  <!-- Seitenstil -->
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body class="bg-light">
-
-  <!-- Header mit Logo und globalen Navigation -->
-  <header class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
-    <div class="container">
-      <!-- logo -->
-      <a class="navbar-brand d-flex align-items-center" href="#">
-        <img src="images/logo.png" alt="Kleiderspenden München Logo" class="logo-img me-2">
-        <div class="brand-text">
-          <span class="brand-title d-block">Kleiderspenden</span>
-          <small class="brand-subtitle d-block">München</small>
-        </div>
-      </a>
-
-      <!-- Button für mobile Applikationen -->
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#globalNav">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-
-      <!-- Globale Navigation -->
-      <nav class="collapse navbar-collapse" id="globalNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link active" href="#hero">Startseite</a></li>
-          <li class="nav-item"><a class="nav-link" href="#registration">Registrierung</a></li>
-          <li class="nav-item"><a class="nav-link" href="#about">Über den Verein</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Kontakt</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <!-- CONTENT -->
-  <main>
-
-    <!-- Hero Sektion -->
-    <section id="hero" class="hero-section py-5">
+    <!-- Seitenstil -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-light">
+    <!-- Header mit Logo und globalen Navigation -->
+    <header class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
       <div class="container">
-        <div class="row align-items-center g-4">
-          <div class="col-md-6">
-            <h1 class="mb-3">Kleiderspenden registrieren</h1>
-            <p class="lead mb-4">
-              Unterstützen Sie Menschen in aktuellen Krisenregionen – Sie entscheiden selbst,
-              wohin Ihre Kleiderspende geschickt wird.
-            </p>
-            <a href="#registration" class="btn btn-primary btn-lg">Jetzt Kleiderspende registrieren</a>
+        <!-- logo -->
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img
+            src="images/logo.png"
+            alt="Kleiderspenden München Logo"
+            class="logo-img me-2"
+          />
+          <div class="brand-text">
+            <span class="brand-title d-block">Kleiderspenden</span>
+            <small class="brand-subtitle d-block">München</small>
           </div>
-          <div class="col-md-6 text-center">
-            <div class="hero-card p-4">
-              <img src="images/logo.png" alt="Kleiderspenden München Logo" class="hero-logo mb-3">
-              <p class="mb-0">
-                Gemeinnütziger Verein in München – Organisation von Kleiderspenden
-                für weltweite Krisenregionen.
+        </a>
+
+        <!-- Button für mobile Applikationen -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#globalNav"
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Globale Navigation -->
+        <nav class="collapse navbar-collapse" id="globalNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#hero">Startseite</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#registration">Registrierung</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">Über den Verein</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Kontakt</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <!-- Hero Sektion -->
+      <section id="hero" class="hero-section py-5">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-md-6">
+              <h1 class="mb-3">Kleiderspenden registrieren</h1>
+              <p class="lead mb-4">
+                Unterstützen Sie Menschen in aktuellen Krisenregionen – Sie
+                entscheiden selbst, wohin Ihre Kleiderspende geschickt wird.
+              </p>
+              <a href="#registration" class="btn btn-primary btn-lg"
+                >Jetzt Kleiderspende registrieren</a
+              >
+            </div>
+            <div class="col-md-6 text-center">
+              <div class="hero-card p-4">
+                <img
+                  src="images/logo.png"
+                  alt="Kleiderspenden München Logo"
+                  class="hero-logo mb-3"
+                />
+                <p class="mb-0">
+                  Gemeinnütziger Verein in München – Organisation von
+                  Kleiderspenden für weltweite Krisenregionen.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Registration Sektion -->
+      <section id="registration" class="py-5 bg-white">
+        <div class="container">
+          <h2 class="mb-4">Registrierung einer Kleiderspende</h2>
+          <p class="text-muted mb-4">
+            Bitte wählen Sie, ob Sie Ihre Kleiderspende an der Geschäftsstelle
+            übergeben oder von unserem Sammelfahrzeug abholen lassen möchten.
+          </p>
+
+          <div class="row g-4">
+            <!-- Formular -->
+            <div class="col-lg-8">
+              <div id="formErrors" class="alert alert-danger d-none"></div>
+
+              <form id="donationForm" novalidate>
+                <!-- Auswahl - Übergabe oder Abholung -->
+                <fieldset class="mb-4">
+                  <legend class="h5 mb-3">Art der Übergabe</legend>
+                  <div class="form-check">
+                    <input
+                      class="form-check-input"
+                      type="radio"
+                      name="donationType"
+                      id="typeOffice"
+                      value="office"
+                      checked
+                    />
+                    <label class="form-check-label" for="typeOffice">
+                      Übergabe an der Geschäftsstelle
+                    </label>
+                  </div>
+                  <div class="form-check mt-2">
+                    <input
+                      class="form-check-input"
+                      type="radio"
+                      name="donationType"
+                      id="typePickup"
+                      value="pickup"
+                    />
+                    <label class="form-check-label" for="typePickup">
+                      Abholung durch Sammelfahrzeug
+                    </label>
+                  </div>
+                </fieldset>
+
+                <!-- Art der Kleidung und Krisengebiet-->
+                <div class="mb-3">
+                  <label for="clothingType" class="form-label"
+                    >Art der Kleidung</label
+                  >
+                  <select id="clothingType" class="form-select" required>
+                    <option value="">Bitte auswählen</option>
+                    <option value="Damenkleidung">Damenkleidung</option>
+                    <option value="Herrenkleidung">Herrenkleidung</option>
+                    <option value="Kinderkleidung">Kinderkleidung</option>
+                    <option value="Mischpaket">Gemischte Kleidung</option>
+                    <option value="Winterkleidung">Winterkleidung</option>
+                    <option value="Sportkleidung">Sportkleidung</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label for="crisisRegion" class="form-label"
+                    >Krisengebiet</label
+                  >
+                  <select id="crisisRegion" class="form-select" required>
+                    <option value="">Bitte auswählen</option>
+                    <option value="Osteuropa">Osteuropa</option>
+                    <option value="Naher Osten">Naher Osten</option>
+                    <option value="Zentralasien">Zentralasien</option>
+                    <option value="Südostasien">Südostasien</option>
+                    <option value="Lateinamerika">Lateinamerika</option>
+                    <option value="Nordafrika">Nordafrika</option>
+                    <option value="Subsahara-Afrika">Subsahara-Afrika</option>
+                  </select>
+                </div>
+
+                <div class="mb-4">
+                  <label for="notes" class="form-label"
+                    >Bemerkungen (optional)</label
+                  >
+                  <textarea
+                    id="notes"
+                    class="form-control"
+                    rows="3"
+                    placeholder="z. B. Größen, Zustand, besondere Hinweise"
+                  ></textarea>
+                </div>
+
+                <!-- Adress bei der Abholung -->
+                <div
+                  id="pickupFields"
+                  class="pickup-fields border-top pt-4 mt-4"
+                >
+                  <h5 class="mb-3">Abholadresse</h5>
+
+                  <p class="text-muted small">
+                    Abholung ist nur möglich, wenn sich Ihre Postleitzahl in
+                    derselben Region wie unsere Geschäftsstelle befindet (erste
+                    zwei Ziffern der PLZ identisch).
+                  </p>
+
+                  <div class="mb-3">
+                    <label for="street" class="form-label"
+                      >Straße und Hausnummer</label
+                    >
+                    <input type="text" id="street" class="form-control" />
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-4 mb-3">
+                      <label for="zip" class="form-label">Postleitzahl</label>
+                      <input
+                        type="text"
+                        id="zip"
+                        class="form-control"
+                        maxlength="5"
+                        inputmode="numeric"
+                      />
+                    </div>
+                    <div class="col-md-8 mb-3">
+                      <label for="city" class="form-label">Ort</label>
+                      <input type="text" id="city" class="form-control" />
+                    </div>
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary mt-3">
+                  Kleiderspende registrieren
+                </button>
+              </form>
+            </div>
+
+            <!-- Info -->
+            <div class="col-lg-4">
+              <aside class="info-box p-4 h-100">
+                <h5>Geschäftsstelle</h5>
+                <p class="mb-1">Kleiderspenden München e.V.</p>
+                <p class="mb-1">Spendestraße 1</p>
+                <p class="mb-1"><strong>80331 München</strong></p>
+                <p class="text-muted small mb-0">
+                  Aus logistischen Gründen müssen für die Abholung die ersten
+                  beiden Ziffern Ihrer PLZ mit <strong>80</strong>
+                  übereinstimmen.
+                </p>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bestätigung -->
+      <section id="confirmationSection" class="py-5 bg-light d-none">
+        <div class="container">
+          <div class="confirmation-card p-4">
+            <h2 class="mb-3">Vielen Dank für Ihre Kleiderspende!</h2>
+            <p class="mb-4">
+              Ihre Registrierung war erfolgreich. Hier finden Sie eine Übersicht
+              über alle Daten.
+            </p>
+
+            <dl class="row">
+              <dt class="col-sm-4">Art der Kleidung</dt>
+              <dd class="col-sm-8" id="confClothing"></dd>
+
+              <dt class="col-sm-4">Krisengebiet</dt>
+              <dd class="col-sm-8" id="confRegion"></dd>
+
+              <dt class="col-sm-4">Übergabeart</dt>
+              <dd class="col-sm-8" id="confType"></dd>
+
+              <dt class="col-sm-4">Ort</dt>
+              <dd class="col-sm-8" id="confLocation"></dd>
+
+              <dt class="col-sm-4">Datum</dt>
+              <dd class="col-sm-8" id="confDate"></dd>
+
+              <dt class="col-sm-4">Uhrzeit</dt>
+              <dd class="col-sm-8" id="confTime"></dd>
+
+              <dt class="col-sm-4">Bemerkungen</dt>
+              <dd class="col-sm-8" id="confNotes"></dd>
+            </dl>
+
+            <a
+              href="#registration"
+              class="btn btn-outline-primary mt-3"
+              id="newRegistrationBtn"
+            >
+              Weitere Kleiderspende registrieren
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="py-5 bg-white">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-8">
+              <h2 class="mb-4 text-center">Über den Verein</h2>
+
+              <p class="lead text-center mb-4">
+                Wir sind ein gemeinnütziger Verein mit Sitz in München und
+                engagieren uns in der Organisation und Koordination von
+                Kleiderspenden für Menschen in weltweiten Krisenregionen.
+              </p>
+
+              <p>
+                Unser Ziel ist es, innerhalb der lokalen Gemeinschaft eine
+                klimabewusste und verantwortungsvolle Unterstützung zu
+                ermöglichen und dabei gleichzeitig umweltschonend zu handeln.
+                Nachhaltigkeit und soziale Verantwortung stehen im Mittelpunkt
+                unserer täglichen Arbeit.
+              </p>
+
+              <p>
+                Jede eingehende Kleiderspende wird von den Vereinsmitgliedern
+                sorgfältig hinsichtlich Qualität, Zustand und Verwendbarkeit
+                geprüft und erst nach dieser Kontrolle für den Weitertransport
+                freigegeben. Auf diese Weise stellen wir sicher, dass die
+                gespendeten Kleidungsstücke tatsächlich dort ankommen, wo sie
+                dringend benötigt werden.
+              </p>
+
+              <p>
+                <strong>Transparenz und Mitbestimmung</strong> sind uns
+                besonders wichtig: Spendende haben die Möglichkeit, selbst zu
+                entscheiden, in welches aktuelle Krisengebiet ihre Kleiderspende
+                versendet werden soll. Dadurch wird jede Spende gezielt,
+                bedarfsorientiert und nachvollziehbar eingesetzt.
               </p>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Registration Sektion -->
-    <section id="registration" class="py-5 bg-white">
-      <div class="container">
-        <h2 class="mb-4">Registrierung einer Kleiderspende</h2>
-        <p class="text-muted mb-4">
-          Bitte wählen Sie, ob Sie Ihre Kleiderspende an der Geschäftsstelle übergeben
-          oder von unserem Sammelfahrzeug abholen lassen möchten.
-        </p>
-
-        <div class="row g-4">
-          <!-- Formular -->
-          <div class="col-lg-8">
-
-            <div id="formErrors" class="alert alert-danger d-none"></div>
-
-            <form id="donationForm" novalidate>
-              <!-- Auswahl - Übergabe oder Abholung -->
-              <fieldset class="mb-4">
-                <legend class="h5 mb-3">Art der Übergabe</legend>
-                <div class="form-check">
-                  <input class="form-check-input" type="radio" name="donationType" id="typeOffice" value="office" checked>
-                  <label class="form-check-label" for="typeOffice">
-                    Übergabe an der Geschäftsstelle
-                    <small class="d-block text-muted">
-                    Sie können die Spende auch durch einen Tablet in der Geschäftsstelle registrieren.
-                    </small>
-                  </label>
-                </div>
-                <div class="form-check mt-2">
-                  <input class="form-check-input" type="radio" name="donationType" id="typePickup" value="pickup">
-                  <label class="form-check-label" for="typePickup">
-                    Abholung durch Sammelfahrzeug
-                  </label>
-                </div>
-              </fieldset>
-
-              <!-- Art der Kleidung und Krisengebiet-->
-              <div class="mb-3">
-                <label for="clothingType" class="form-label">Art der Kleidung</label>
-                <select id="clothingType" class="form-select" required>
-                  <option value="">Bitte auswählen</option>
-                  <option value="Damenkleidung">Damenkleidung</option>
-                  <option value="Herrenkleidung">Herrenkleidung</option>
-                  <option value="Kinderkleidung">Kinderkleidung</option>
-                  <option value="Mischpaket">Gemischte Kleidung</option>
-                  <option value="Winterkleidung">Winterkleidung</option>
-                  <option value="Sportkleidung">Sportkleidung</option>
-                </select>
-              </div>
-
-              <div class="mb-3">
-                <label for="crisisRegion" class="form-label">Krisengebiet</label>
-                <select id="crisisRegion" class="form-select" required>
-                  <option value="">Bitte auswählen</option>
-                  <option value="Osteuropa">Osteuropa</option>
-                  <option value="Naher Osten">Naher Osten</option>
-                  <option value="Zentralasien">Zentralasien</option>
-                  <option value="Südostasien">Südostasien</option>
-                  <option value="Lateinamerika">Lateinamerika</option>
-                  <option value="Nordafrika">Nordafrika</option>
-                  <option value="Subsahara-Afrika">Subsahara-Afrika</option>
-                </select>
-              </div>
-
-              <div class="mb-4">
-                <label for="notes" class="form-label">Bemerkungen (optional)</label>
-                <textarea id="notes" class="form-control" rows="3"
-                          placeholder="z. B. Größen, Zustand, besondere Hinweise"></textarea>
-              </div>
-
-              <!-- Adress bei der Abholung -->
-              <div id="pickupFields" class="pickup-fields border-top pt-4 mt-4">
-                <h5 class="mb-3">Abholadresse</h5>
-
-                <p class="text-muted small">
-                  Abholung ist nur möglich, wenn sich Ihre Postleitzahl in derselben Region
-                  wie unsere Geschäftsstelle befindet (erste zwei Ziffern der PLZ identisch).
-                </p>
-
-                <div class="mb-3">
-                  <label for="street" class="form-label">Straße und Hausnummer</label>
-                  <input type="text" id="street" class="form-control">
-                </div>
-
-                <div class="row">
-                  <div class="col-md-4 mb-3">
-                    <label for="zip" class="form-label">Postleitzahl</label>
-                    <input type="text" id="zip" class="form-control" maxlength="5" inputmode="numeric">
-                  </div>
-                  <div class="col-md-8 mb-3">
-                    <label for="city" class="form-label">Ort</label>
-                    <input type="text" id="city" class="form-control">
-                  </div>
-                </div>
-              </div>
-
-              <button type="submit" class="btn btn-primary mt-3">
-                Kleiderspende registrieren
-              </button>
-            </form>
-          </div>
-
-          <!-- Info -->
-          <div class="col-lg-4">
-            <aside class="info-box p-4 h-100">
-              <h5>Geschäftsstelle</h5>
-              <p class="mb-1">Kleiderspenden München e.V.</p>
-              <p class="mb-1">Spendestraße 1</p>
-              <p class="mb-1"><strong>80332 München</strong></p>
-              <p class="text-muted small mb-0">
-                Aus logistischen Grunden müssen für die Abholung die ersten beiden Ziffern Ihrer PLZ mit <strong>80</strong>
-                übereinstimmen.
-              </p>
-            </aside>
-          </div>
+      <!-- Kontakt -->
+      <section id="contact" class="py-5 bg-light">
+        <div class="container">
+          <h2 class="mb-3">Kontakt</h2>
+          <p class="mb-1">E-Mail: info@kleiderspenden-muenchen.de</p>
+          <p class="mb-0">Telefon: +49 (0)89 333 333 0</p>
         </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-top py-3">
+      <div
+        class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2"
+      >
+        <small>© 2025 Umweltfreundliche Kleiderspenden München e.V</small>
+        <small>
+          <a href="#" class="text-decoration-none">Impressum</a> ·
+          <a href="#" class="text-decoration-none">Datenschutz</a>
+        </small>
       </div>
-    </section>
+    </footer>
 
-    <!-- Bestätigung -->
-    <section id="confirmationSection" class="py-5 bg-light d-none">
-      <div class="container">
-        <div class="confirmation-card p-4">
-          <h2 class="mb-3">Vielen Dank für Ihre Kleiderspende!</h2>
-          <p class="mb-4">
-            Ihre Registrierung war erfolgreich. Hier finden Sie eine Übersicht über alle Daten.
-          </p>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-          <dl class="row">
-            <dt class="col-sm-4">Art der Kleidung</dt>
-            <dd class="col-sm-8" id="confClothing"></dd>
-
-            <dt class="col-sm-4">Krisengebiet</dt>
-            <dd class="col-sm-8" id="confRegion"></dd>
-
-            <dt class="col-sm-4">Übergabeart</dt>
-            <dd class="col-sm-8" id="confType"></dd>
-
-            <dt class="col-sm-4">Ort</dt>
-            <dd class="col-sm-8" id="confLocation"></dd>
-
-            <dt class="col-sm-4">Datum</dt>
-            <dd class="col-sm-8" id="confDate"></dd>
-
-            <dt class="col-sm-4">Uhrzeit</dt>
-            <dd class="col-sm-8" id="confTime"></dd>
-
-            <dt class="col-sm-4">Bemerkungen</dt>
-            <dd class="col-sm-8" id="confNotes"></dd>
-          </dl>
-
-          <a href="#registration" class="btn btn-outline-primary mt-3" id="newRegistrationBtn">
-            Weitere Kleiderspende registrieren
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="py-5 bg-white">
-      <div class="container">
-        <h2 class="mb-3">Über den Verein</h2>
-        <p>
-          Wir sind ein gemeinnütziger Verein in München und organiesieren Kleiderspenden
-          für Menschen in weltweiten Krisenregionen. Transparenz und Mitbestimmung sind uns wichtig:
-          Spendende können selbst auswählen, in welches Krisengebiet ihre Spende verschickt werden soll.
-        </p>
-      </div>
-    </section>
-
-    <!-- Kontakt -->
-    <section id="contact" class="py-5 bg-light">
-      <div class="container">
-        <h2 class="mb-3">Kontakt</h2>
-        <p class="mb-1">E-Mail: info@kleiderspenden-muenchen.de</p>
-        <p class="mb-0">Telefon: +49 (0)89 333 333 0</p>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="bg-white border-top py-3">
-    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
-      <small>© 2025 Kleiderspenden München e.V.</small>
-      <small>
-        <a href="#" class="text-decoration-none">Impressum</a> ·
-        <a href="#" class="text-decoration-none">Datenschutz</a>
-      </small>
-    </div>
-  </footer>
-
-  <!-- Bootstrap JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-  <!-- JS -->
-  <script src="script.js"></script>
-</body>
+    <!-- JS -->
+    <script src="script.js"></script>
+  </body>
 </html>
